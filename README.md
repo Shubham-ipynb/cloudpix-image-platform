@@ -88,14 +88,13 @@ The claim the whole product rests on, stated plainly: your files never leave you
 ### The tool catalogue
 48 tools, filterable by photos / PDFs / pages, searchable. Each one runs locally.
 
-![Tools](docs/tools.png)
+![Tools](docs/tools__img-pdf.png)
 
 ### Tools in use
 Compression with a target size, and assembling many images into one ordered PDF — both entirely
 client-side.
 
-![Compress](docs/tools_compress.png)
-![Images to PDF](docs/tools_img-pdf.png)
+![Compress](docs/tools__compress.png)
 
 ### Authenticated workspace
 Hosted image sets with quota, marketplace mode and per-set product counts — the part that does need
@@ -109,7 +108,7 @@ a server.
 Users with their own quotas and usage, and the upload ledger across the estate.
 
 ![Users](docs/admin_users.png)
-![Uploads](docs/admin_uploads.png)
+![Uploads](docs/admin.png)
 
 ### Why it exists
 The product rationale, stated for the people who have to trust it.
