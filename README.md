@@ -90,29 +90,31 @@ The claim the whole product rests on, stated plainly: your files never leave you
 
 ![Tools](docs/tools.png)
 
-### A tool in use
-Compression with a target size, previewed before saving.
+### Tools in use
+Compression with a target size, and assembling many images into one ordered PDF — both entirely
+client-side.
 
 ![Compress](docs/tools_compress.png)
+![Images to PDF](docs/tools_img-pdf.png)
 
 ### Authenticated workspace
-Image sets, quota and hosted links — the part that does need a server.
+Hosted image sets with quota, marketplace mode and per-set product counts — the part that does need
+a server.
 
 ![Workspace](docs/dashboard.png)
+![Set detail](docs/set_detail.png)
 ![Upload](docs/upload.png)
 
-### Data inspection
-A Parquet viewer in the browser — schema and rows, no warehouse round trip.
-
-![Parquet viewer](docs/parquet_viewer.png)
-
 ### Administration
-Users, quotas, usage analytics, and a security surface with TOTP and admin re-authentication for
-sensitive actions.
+Users with their own quotas and usage, and the upload ledger across the estate.
 
-![Admin](docs/admin_dashboard.png)
 ![Users](docs/admin_users.png)
-![Security](docs/admin_security.png)
+![Uploads](docs/admin_uploads.png)
+
+### Why it exists
+The product rationale, stated for the people who have to trust it.
+
+![About](docs/about.png)
 
 ---
 
